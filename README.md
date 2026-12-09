@@ -6,20 +6,21 @@ You can install font from [Nerd Fonts](https://www.nerdfonts.com/) to show icons
 
 ## System Packages
 
-| Package | Optional |
-| ------- | -------- |
-| bash    |          |
-| gcc     |          |
-| make    |          |
-| git     |          |
-| lazygit |          |
-| rp      |          |
-| shfmt   |          |
-| node    |          |
-| java    |          |
-| maven   |          |
-| python  |          |
-| jdtls   |          |
+| Package  | Optional                    |
+| -------- | --------------------------- |
+| bash     |                             |
+| gcc      |                             |
+| make     |                             |
+| git      |                             |
+| lazygit  |                             |
+| rp       |                             |
+| shfmt    |                             |
+| node     |                             |
+| java     |                             |
+| maven    |                             |
+| python   |                             |
+| jdtls    |                             |
+| tsserver | `npm install -g typescript` |
 
 # Git
 
@@ -46,12 +47,13 @@ Telescope will search binary for live grep in the following order.
 
 # LSP
 
-| Language   | Tool               | Installation                                                                       |
-| ---------- | ------------------ | ---------------------------------------------------------------------------------- |
-| TypeScript | typescript-tools   | No need to install. Included in typescript-tools plugin.                           |
-| Java       | jdtls              | [Installation guide](https://github.com/eclipse-jdtls/eclipse.jdt.ls#installation) |
-| Java DAP   | java-debug-adapter | `:MasonInstall java-debug-adapter`                                                 |
-| Python     | basedpyright       | `:MasonInstall basedpyright` or `uv tool install basedpyright`                     |
+| Language   | Tool               | Installation                                                                                                                                                           |
+| ---------- | ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| TypeScript | typescript-tools   | No separate TS LSP needed. The tool directly uses the tsserver. But you should have a tsserver installed in your local project or global(`npm install -g typescript`). |
+| Java       | jdtls              | [Installation guide](https://github.com/eclipse-jdtls/eclipse.jdt.ls#installation)                                                                                     |
+| Java DAP   | java-debug-adapter | `:MasonInstall java-debug-adapter`                                                                                                                                     |
+| Python     | basedpyright       | Mason Managed - Easy Installation. `:MasonInstall basedpyright` or `uv tool install basedpyright`                                                                      |
+| Python     | ty                 | Compiled Standalone Binary. [Installation guide](https://docs.astral.sh/ty/installation/)                                                                              |
 
 # Formatter
 
