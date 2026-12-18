@@ -18,6 +18,7 @@ return {
 				json = { "prettier" },
 				jsonc = { "prettier" },
 				html = { "prettier" },
+				htmlangular = { "prettier", stop_after_first = true },
 				css = { "prettier" },
 				scss = { "prettier" },
 				yaml = { "prettier" },

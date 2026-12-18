@@ -1,4 +1,4 @@
-local tsTools = require("config.typescript-tools")
+local tsTools = require("config.lsp.typescript-tools")
 
 return {
 	"pmizio/typescript-tools.nvim",

@@ -49,5 +49,9 @@ require("config.keymaps")
 -- options
 require("config.options")
 -- lsp
-require("config.jdtls")
-require("config.basedpyright")
+require("config.lsp.jdtls")
+require("config.lsp.basedpyright")
+require("config.lsp.angularls")
+
+-- formatter
+require("config.formatter.angular")

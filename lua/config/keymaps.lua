@@ -128,5 +128,5 @@ vim.keymap.set("n", "<F11>", require("dap").step_into, { desc = "Debug: Step Int
 vim.keymap.set("n", "<F12>", require("dap").step_out, { desc = "Debug: Step Out" })
 vim.keymap.set("n", "<leader>db", require("dap").toggle_breakpoint, { desc = "Debug: Toggle Breakpoint" })
 
-vim.keymap.set("n", "<C-u>", "15<C-u>zz", { desc = "Scroll up 15 lines and center" })
-vim.keymap.set("n", "<C-d>", "15<C-d>zz", { desc = "Scroll down 15 lines and center" })
+vim.keymap.set("n", "<C-u>", "10<C-u>", { desc = "Scroll up 15 lines and center" })
+vim.keymap.set("n", "<C-d>", "10<C-d>", { desc = "Scroll down 15 lines and center" })
