@@ -1,4 +1,14 @@
 return {
+	init = function()
+		vim.api.nvim_create_autocmd("VimEnter", {
+			group = vim.api.nvim_create_augroup("NeotreeOnStartup", { clear = true }),
+			callback = function()
+				vim.cmd("Neotree close")
+				vim.cmd("Neotree toggle")
+				vim.cmd("Neotree focus")
+			end,
+		})
+	end,
 	config = function(_, opts)
 		require("neo-tree").setup(opts)
 		-- vim.api.nvim_create_autocmd("FileType", {
@@ -30,6 +40,10 @@ return {
 		--		},
 		--	},
 		--
+		open_files_in_last_window = true,
+		filesystem = {
+			hijack_netrw_behavior = "open_default",
+		},
 		filesystem = {
 			filtered_items = {
 				visible = true, -- This ensures filtered items remain visible

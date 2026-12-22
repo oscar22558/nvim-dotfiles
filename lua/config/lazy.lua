@@ -1,3 +1,7 @@
+if vim.fn.has("win32") == 1 then
+	vim.env.PATH = "C:\\Windows\\System32;" .. vim.env.PATH
+end
+
 -- Bootstrap lazy.nvim
 local lazypath = vim.fn.stdpath("data") .. "/lazy/lazy.nvim"
 if not (vim.uv or vim.loop).fs_stat(lazypath) then

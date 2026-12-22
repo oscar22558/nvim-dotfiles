@@ -10,6 +10,7 @@ return {
 			"nvim-tree/nvim-web-devicons", -- optional, but recommended
 		},
 		lazy = false, -- neo-tree will lazily load itself
+		init = neoTree.init,
 		opts = neoTree.opts,
 		config = neoTree.config,
 	},
