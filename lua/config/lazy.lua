@@ -56,6 +56,7 @@ require("config.options")
 require("config.lsp.jdtls")
 require("config.lsp.basedpyright")
 require("config.lsp.angularls")
+require("config.lsp.clangd")
 
 -- formatter
 require("config.formatter.angular")

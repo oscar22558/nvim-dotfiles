@@ -31,6 +31,9 @@ return {
 				lua = { "stylua" },
 				-- python
 				python = { "ruff_organize_imports", "ruff_format" },
+				-- c/c++
+				c = { "clang-format" },
+				cpp = { "clang-format" },
 			},
 			format_on_save = {
 				timeout_ms = 10000,
